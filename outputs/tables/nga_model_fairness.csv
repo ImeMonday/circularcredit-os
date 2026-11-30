@@ -1,0 +1,37 @@
+target,dimension,group,n,actual_rate,mean_predicted,tpr,fpr,selection_rate,tpr_gap_in_dimension,flag_tpr_gap_gt_0.10
+has_account,gender,Male,553,0.843,0.837,0.97,0.471,0.892,0.067,False
+has_account,gender,Female,447,0.711,0.72,0.903,0.372,0.749,0.067,False
+has_account,residence,Rural,470,0.698,0.702,0.896,0.324,0.723,0.08,False
+has_account,residence,Urban,530,0.86,0.859,0.976,0.581,0.921,0.08,False
+has_account,income_quintile,Poorest 20%,134,0.53,0.537,0.789,0.19,0.507,0.191,True
+has_account,income_quintile,Q2,181,0.702,0.706,0.913,0.389,0.757,0.191,True
+has_account,income_quintile,Q3,173,0.775,0.781,0.933,0.513,0.838,0.191,True
+has_account,income_quintile,Q4,228,0.89,0.874,0.98,0.6,0.939,0.191,True
+has_account,income_quintile,Richest 20%,284,0.877,0.883,0.976,0.6,0.93,0.191,True
+has_account,education,Primary or less,164,0.463,0.479,0.671,0.261,0.451,0.329,True
+has_account,education,Secondary,804,0.845,0.843,0.971,0.512,0.899,0.329,True
+has_account,education,Tertiary,30,0.9,0.913,1.0,0.667,0.967,0.329,True
+has_account,age_band,15-24,307,0.596,0.609,0.885,0.242,0.625,0.101,True
+has_account,age_band,25-34,355,0.887,0.878,0.965,0.725,0.938,0.101,True
+has_account,age_band,35-49,276,0.87,0.877,0.971,0.611,0.924,0.101,True
+has_account,age_band,50+,62,0.742,0.713,0.87,0.5,0.774,0.101,True
+has_account,workforce,Outside workforce,205,0.566,0.581,0.845,0.247,0.585,0.115,True
+has_account,workforce,In workforce,795,0.84,0.837,0.96,0.528,0.891,0.115,True
+digital_payment,gender,Male,553,0.754,0.75,0.933,0.544,0.837,0.072,False
+digital_payment,gender,Female,447,0.629,0.635,0.861,0.349,0.671,0.072,False
+digital_payment,residence,Rural,470,0.638,0.64,0.867,0.353,0.681,0.065,False
+digital_payment,residence,Urban,530,0.751,0.751,0.932,0.545,0.836,0.065,False
+digital_payment,income_quintile,Poorest 20%,134,0.44,0.446,0.695,0.147,0.388,0.265,True
+digital_payment,income_quintile,Q2,181,0.591,0.599,0.813,0.446,0.663,0.265,True
+digital_payment,income_quintile,Q3,173,0.671,0.675,0.897,0.474,0.757,0.265,True
+digital_payment,income_quintile,Q4,228,0.829,0.809,0.958,0.744,0.921,0.265,True
+digital_payment,income_quintile,Richest 20%,284,0.799,0.807,0.96,0.561,0.88,0.265,True
+digital_payment,education,Primary or less,164,0.402,0.412,0.545,0.173,0.323,0.418,True
+digital_payment,education,Secondary,804,0.75,0.752,0.942,0.562,0.847,0.418,True
+digital_payment,education,Tertiary,30,0.9,0.833,0.963,0.667,0.933,0.418,True
+digital_payment,age_band,15-24,307,0.537,0.544,0.848,0.225,0.56,0.165,True
+digital_payment,age_band,25-34,355,0.797,0.793,0.933,0.736,0.893,0.165,True
+digital_payment,age_band,35-49,276,0.764,0.768,0.934,0.631,0.862,0.165,True
+digital_payment,age_band,50+,62,0.629,0.611,0.769,0.261,0.581,0.165,True
+digital_payment,workforce,Outside workforce,205,0.434,0.448,0.652,0.233,0.415,0.289,True
+digital_payment,workforce,In workforce,795,0.766,0.763,0.941,0.565,0.853,0.289,True

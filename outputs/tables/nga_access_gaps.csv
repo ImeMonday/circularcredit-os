@@ -1,0 +1,37 @@
+target,dimension,group,n,weighted_rate_pct,ci95_low,ci95_high
+has_account,gender,Male,553,74.3,68.6,80.1
+has_account,gender,Female,447,52.2,46.2,58.8
+has_account,residence,Rural,470,55.8,49.7,62.7
+has_account,residence,Urban,530,71.6,65.7,78.5
+has_account,income_quintile,Poorest 20%,134,35.6,25.7,46.7
+has_account,income_quintile,Q2,181,57.8,48.9,68.0
+has_account,income_quintile,Q3,173,67.5,56.9,77.5
+has_account,income_quintile,Q4,228,77.2,68.6,86.6
+has_account,income_quintile,Richest 20%,284,78.0,69.2,85.0
+has_account,education,Primary or less,164,42.2,33.3,50.6
+has_account,education,Secondary,804,79.5,76.0,83.0
+has_account,education,Tertiary,30,87.2,69.2,100.0
+has_account,age_band,15-24,307,44.4,37.7,51.5
+has_account,age_band,25-34,355,78.2,71.4,85.1
+has_account,age_band,35-49,276,76.5,68.0,84.1
+has_account,age_band,50+,62,59.9,45.6,76.9
+has_account,workforce,Outside workforce,205,42.7,35.0,51.8
+has_account,workforce,In workforce,795,71.1,66.3,76.1
+digital_payment,gender,Male,553,63.1,56.8,69.4
+digital_payment,gender,Female,447,45.9,40.0,51.9
+digital_payment,residence,Rural,470,50.4,44.8,57.6
+digital_payment,residence,Urban,530,59.0,52.9,66.2
+digital_payment,income_quintile,Poorest 20%,134,28.4,19.8,39.2
+digital_payment,income_quintile,Q2,181,49.3,40.7,59.6
+digital_payment,income_quintile,Q3,173,56.0,46.3,66.7
+digital_payment,income_quintile,Q4,228,72.4,64.1,81.6
+digital_payment,income_quintile,Richest 20%,284,66.0,57.2,74.8
+digital_payment,education,Primary or less,164,35.9,28.4,44.9
+digital_payment,education,Secondary,804,68.4,64.4,72.6
+digital_payment,education,Tertiary,30,87.2,69.2,100.0
+digital_payment,age_band,15-24,307,39.4,33.0,46.2
+digital_payment,age_band,25-34,355,70.4,63.0,76.9
+digital_payment,age_band,35-49,276,64.5,55.8,73.5
+digital_payment,age_band,50+,62,45.4,31.8,61.4
+digital_payment,workforce,Outside workforce,205,32.5,24.5,40.2
+digital_payment,workforce,In workforce,795,62.9,57.8,68.5

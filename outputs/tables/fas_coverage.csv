@@ -1,0 +1,13 @@
+,n_economies_with_value,share
+branches_per_100k,135,0.96
+atms_per_100k,135,0.96
+deposit_accts_per_1000,104,0.74
+loan_accts_per_1000,91,0.65
+mm_accounts_per_1000,56,0.4
+mm_agents_per_100k,51,0.36
+mm_value_pct_gdp,58,0.41
+total_loans_pct_gdp,135,0.96
+total_deposits_pct_gdp,135,0.96
+sme_loans_pct_gdp,75,0.53
+sme_share_of_corp_loan_accts,50,0.35
+gender_ratio_borrowers,51,0.36

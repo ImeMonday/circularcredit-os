@@ -1,0 +1,109 @@
+{
+  "inclusion": {
+    "n_economies": 141,
+    "n_below_80_account": 81,
+    "nigeria_account": 63.0,
+    "nigeria_account_expected": 62.5,
+    "nigeria_borrowed": 9.0,
+    "nigeria_borrowed_expected": 14.5,
+    "women": 52.2,
+    "men": 74.3,
+    "women_dp": 45.9,
+    "men_dp": 63.1,
+    "gender_gap_pts": -22.1,
+    "gender_gap_ci": [
+      -30.6,
+      -13.4
+    ],
+    "rural": 55.8,
+    "urban": 71.6,
+    "poorest": 35.6,
+    "richest": 78.0,
+    "age_15_24": 44.4,
+    "age_25_34": 78.2,
+    "auc_account": 0.9,
+    "auc_digital": 0.85,
+    "country_auc_account": 0.82,
+    "unbanked_share": 36.7,
+    "unbanked_with_phone": 62.6,
+    "unbanked_using_internet": 10.4
+  },
+  "sme_portfolio_synthetic": {
+    "n_smes": 180,
+    "n_referred_short_ledger": 16,
+    "approved_baseline_wc_only": 158,
+    "approved_same_total_no_upgrade": 134,
+    "approved_after_verified_upgrade": 158,
+    "newly_approved_vs_control": 24,
+    "capital_unlocked_vs_control_usd": 469720.0,
+    "avg_stepdown_bps_among_approved": 81.0,
+    "median_payback_months": 29.6,
+    "diesel_litres_avoided_per_year": 655590.0,
+    "co2e_tonnes_avoided_per_year": 1757.0,
+    "waste_value_avoided_per_month_usd": 18843.0
+  },
+  "sensitivity": [
+    {
+      "base_rate": 0.15,
+      "fuel_saving_multiplier": 0.6,
+      "newly_approved": 20,
+      "capital_unlocked_usd": 353294.0
+    },
+    {
+      "base_rate": 0.15,
+      "fuel_saving_multiplier": 1.0,
+      "newly_approved": 23,
+      "capital_unlocked_usd": 441191.0
+    },
+    {
+      "base_rate": 0.15,
+      "fuel_saving_multiplier": 1.4,
+      "newly_approved": 25,
+      "capital_unlocked_usd": 489337.0
+    },
+    {
+      "base_rate": 0.22,
+      "fuel_saving_multiplier": 0.6,
+      "newly_approved": 20,
+      "capital_unlocked_usd": 371201.0
+    },
+    {
+      "base_rate": 0.22,
+      "fuel_saving_multiplier": 1.0,
+      "newly_approved": 24,
+      "capital_unlocked_usd": 469720.0
+    },
+    {
+      "base_rate": 0.22,
+      "fuel_saving_multiplier": 1.4,
+      "newly_approved": 25,
+      "capital_unlocked_usd": 520552.0
+    },
+    {
+      "base_rate": 0.3,
+      "fuel_saving_multiplier": 0.6,
+      "newly_approved": 21,
+      "capital_unlocked_usd": 398728.0
+    },
+    {
+      "base_rate": 0.3,
+      "fuel_saving_multiplier": 1.0,
+      "newly_approved": 26,
+      "capital_unlocked_usd": 506613.0
+    },
+    {
+      "base_rate": 0.3,
+      "fuel_saving_multiplier": 1.4,
+      "newly_approved": 30,
+      "capital_unlocked_usd": 594508.0
+    }
+  ],
+  "unverified_assumptions": [
+    "base_rate_annual",
+    "diesel_co2e_kg_per_litre",
+    "diesel_price_usd_per_litre",
+    "score_thresholds",
+    "score_weights",
+    "tenor_months"
+  ]
+}

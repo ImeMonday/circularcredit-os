@@ -1,0 +1,159 @@
+{
+  "typology": "Tier 2: strongest on account ownership & mobile phones; weakest on ATMs",
+  "dq_flags": "mm_agents_per_100k=1.767e+04: implausibly many agent outlets per adult; likely a definition change; mm_accounts_per_1000=1167: more mobile money accounts than adults; accounts, not unique users; sme_loans_pct_gdp=0.04019: very low SME loan share; probably partial reporting of the SME category",
+  "indicators": {
+    "has_account": {
+      "value": 63.0,
+      "global_percentile": 38.0,
+      "n_economies": 141
+    },
+    "digital_payment": {
+      "value": 54.0,
+      "global_percentile": 55.0,
+      "n_economies": 98
+    },
+    "saved_formally": {
+      "value": 43.0,
+      "global_percentile": 86.0,
+      "n_economies": 98
+    },
+    "borrowed_formally": {
+      "value": 9.0,
+      "global_percentile": 18.0,
+      "n_economies": 98
+    },
+    "mobile_phone": {
+      "value": 84.0,
+      "global_percentile": 25.0,
+      "n_economies": 141
+    },
+    "internet_use": {
+      "value": 38.0,
+      "global_percentile": 11.0,
+      "n_economies": 141
+    },
+    "branches_per_100k": {
+      "value": 3.34,
+      "global_percentile": 14.0,
+      "n_economies": 135
+    },
+    "atms_per_100k": {
+      "value": 12.32,
+      "global_percentile": 19.0,
+      "n_economies": 135
+    },
+    "total_loans_pct_gdp": {
+      "value": 11.25,
+      "global_percentile": 9.0,
+      "n_economies": 135
+    },
+    "sme_loans_pct_gdp": {
+      "value": 0.04,
+      "global_percentile": 0.0,
+      "n_economies": 75
+    },
+    "digital_first_index": {
+      "value": 37.9,
+      "global_percentile": 32.0,
+      "n_economies": 99
+    }
+  },
+  "has_account_expected_from_supply_and_connectivity": 62.5,
+  "has_account_gap_vs_expected_pts": 0.5,
+  "digital_payment_expected_from_supply_and_connectivity": 50.3,
+  "digital_payment_gap_vs_expected_pts": 3.7,
+  "borrowed_formally_expected_from_supply_and_connectivity": 14.5,
+  "borrowed_formally_gap_vs_expected_pts": -5.5,
+  "peers": [
+    {
+      "economy": "Egypt, Arab Rep.",
+      "has_account": 43.0,
+      "digital_payment": 36.0,
+      "borrowed_formally": 10.0,
+      "mobile_phone": 85.0,
+      "internet_use": 55.0,
+      "typology": "Tier 3: strongest on bank branches & ATMs; weakest on account ownership"
+    },
+    {
+      "economy": "Ethiopia",
+      "has_account": 49.0,
+      "digital_payment": 21.0,
+      "borrowed_formally": 4.0,
+      "mobile_phone": 58.0,
+      "internet_use": 14.0,
+      "typology": "Tier 4: strongest on bank branches & bank lending; weakest on mobile phones"
+    },
+    {
+      "economy": "Ghana",
+      "has_account": 81.0,
+      "digital_payment": 80.0,
+      "borrowed_formally": 29.0,
+      "mobile_phone": 88.0,
+      "internet_use": 55.0,
+      "typology": "Tier 2: strongest on account ownership & mobile phones; weakest on ATMs"
+    },
+    {
+      "economy": "India",
+      "has_account": 89.0,
+      "digital_payment": 48.0,
+      "borrowed_formally": 15.0,
+      "mobile_phone": 66.0,
+      "internet_use": 46.0,
+      "typology": "Tier 3: strongest on bank branches & ATMs; weakest on account ownership"
+    },
+    {
+      "economy": "Kenya",
+      "has_account": 90.0,
+      "digital_payment": 89.0,
+      "borrowed_formally": 38.0,
+      "mobile_phone": 93.0,
+      "internet_use": 60.0,
+      "typology": "Tier 2: strongest on account ownership & mobile phones; weakest on ATMs"
+    },
+    {
+      "economy": "Nigeria",
+      "has_account": 63.0,
+      "digital_payment": 54.0,
+      "borrowed_formally": 9.0,
+      "mobile_phone": 84.0,
+      "internet_use": 38.0,
+      "typology": "Tier 2: strongest on account ownership & mobile phones; weakest on ATMs"
+    },
+    {
+      "economy": "Senegal",
+      "has_account": 76.0,
+      "digital_payment": 73.0,
+      "borrowed_formally": 23.0,
+      "mobile_phone": 87.0,
+      "internet_use": 70.0,
+      "typology": "Tier 2: strongest on account ownership & mobile phones; weakest on ATMs"
+    },
+    {
+      "economy": "South Africa",
+      "has_account": 81.0,
+      "digital_payment": 67.0,
+      "borrowed_formally": 13.0,
+      "mobile_phone": 87.0,
+      "internet_use": 68.0,
+      "typology": "Tier 1: strongest on account ownership & internet use; weakest on bank branches"
+    },
+    {
+      "economy": "Tanzania",
+      "has_account": 60.0,
+      "digital_payment": 57.0,
+      "borrowed_formally": 9.0,
+      "mobile_phone": 78.0,
+      "internet_use": 20.0,
+      "typology": "Tier 2: strongest on account ownership & mobile phones; weakest on ATMs"
+    },
+    {
+      "economy": "Uganda",
+      "has_account": 73.0,
+      "digital_payment": 71.0,
+      "borrowed_formally": 29.0,
+      "mobile_phone": 79.0,
+      "internet_use": 38.0,
+      "typology": "Tier 2: strongest on account ownership & mobile phones; weakest on ATMs"
+    }
+  ]
+}

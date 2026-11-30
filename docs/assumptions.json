@@ -1,0 +1,254 @@
+{
+  "assumptions": {
+    "generator_ownership_share": {
+      "value": 0.707,
+      "unit": "share of firms",
+      "status": "PUBLISHED",
+      "source": "AfDB, reported Jun 2026: 70.7% of Nigerian firms own or share generators",
+      "note": ""
+    },
+    "outage_loss_share_low": {
+      "value": 0.03,
+      "unit": "share of annual sales",
+      "status": "PUBLISHED",
+      "source": "AfDB, reported Jun 2026: outages cost about 3% of annual sales",
+      "note": "reference only"
+    },
+    "outage_loss_share_high": {
+      "value": 0.156,
+      "unit": "share of annual sales",
+      "status": "PUBLISHED",
+      "source": "Energy for Growth Hub table based on older World Bank Enterprise Surveys; check survey year",
+      "note": "reference only; sources disagree, show as a range"
+    },
+    "min_dscr": {
+      "value": 1.2,
+      "unit": "x",
+      "status": "POLICY",
+      "source": "Lender policy",
+      "note": ""
+    },
+    "target_dscr": {
+      "value": 1.35,
+      "unit": "x",
+      "status": "POLICY",
+      "source": "Lender policy: payment capacity is sized to this DSCR",
+      "note": ""
+    },
+    "max_revenue_multiple": {
+      "value": 3.0,
+      "unit": "x monthly revenue",
+      "status": "POLICY",
+      "source": "Lender policy",
+      "note": ""
+    },
+    "min_ledger_months": {
+      "value": 6,
+      "unit": "months",
+      "status": "POLICY",
+      "source": "Below this the case is referred to manual review",
+      "note": ""
+    },
+    "thin_file_months": {
+      "value": 12,
+      "unit": "months",
+      "status": "POLICY",
+      "source": "Below this the thin-file haircut applies",
+      "note": ""
+    },
+    "thin_file_haircut": {
+      "value": 0.75,
+      "unit": "x limit",
+      "status": "POLICY",
+      "source": "Limit multiplier for thin files",
+      "note": ""
+    },
+    "green_floor_score": {
+      "value": 40,
+      "unit": "score 0-100",
+      "status": "POLICY",
+      "source": "Minimum resource score to join the green step-down programme",
+      "note": ""
+    },
+    "stepdown_tiers": {
+      "value": [
+        [
+          10,
+          100
+        ],
+        [
+          20,
+          175
+        ],
+        [
+          30,
+          250
+        ]
+      ],
+      "unit": "score gain -> bps",
+      "status": "POLICY",
+      "source": "Verified score improvement unlocks a rate step-down",
+      "note": ""
+    },
+    "rate_floor_annual": {
+      "value": 0.1,
+      "unit": "per year",
+      "status": "POLICY",
+      "source": "Rate cannot fall below this floor",
+      "note": ""
+    },
+    "base_rate_annual": {
+      "value": 0.22,
+      "unit": "per year",
+      "status": "ILLUSTRATIVE",
+      "source": "TODO cite a current SME lending rate",
+      "note": ""
+    },
+    "tenor_months": {
+      "value": 24,
+      "unit": "months",
+      "status": "ILLUSTRATIVE",
+      "source": "TODO cite typical working-capital tenor",
+      "note": ""
+    },
+    "diesel_price_usd_per_litre": {
+      "value": 1.0,
+      "unit": "USD/litre",
+      "status": "ILLUSTRATIVE",
+      "source": "TODO cite current pump price",
+      "note": ""
+    },
+    "diesel_co2e_kg_per_litre": {
+      "value": 2.68,
+      "unit": "kgCO2e/litre",
+      "status": "ILLUSTRATIVE",
+      "source": "TODO cite an emission-factor source",
+      "note": ""
+    },
+    "score_weights": {
+      "value": {
+        "energy_cost_share": 0.35,
+        "fuel_share_of_energy": 0.25,
+        "waste_ratio": 0.25,
+        "circular_input_share": 0.15
+      },
+      "unit": "weights",
+      "status": "ILLUSTRATIVE",
+      "source": "Index design; justify in README",
+      "note": ""
+    },
+    "score_thresholds": {
+      "value": {
+        "energy_cost_share": [
+          0.05,
+          0.3
+        ],
+        "fuel_share_of_energy": [
+          0.1,
+          0.8
+        ],
+        "waste_ratio": [
+          0.02,
+          0.15
+        ],
+        "circular_input_share": [
+          0.3,
+          0.0
+        ]
+      },
+      "unit": "[good, poor]",
+      "status": "ILLUSTRATIVE",
+      "source": "Sector benchmarks; replace with cited ranges",
+      "note": ""
+    }
+  },
+  "upgrades": {
+    "solar_cold_storage": {
+      "label": "Solar + cold storage",
+      "capex_usd": 12000.0,
+      "fuel_savings_pct": 0.55,
+      "waste_reduction_pct": 0.25,
+      "circular_share_gain": 0.0,
+      "status": "ILLUSTRATIVE"
+    },
+    "waste_recovery": {
+      "label": "Waste recovery line",
+      "capex_usd": 6000.0,
+      "fuel_savings_pct": 0.0,
+      "waste_reduction_pct": 0.4,
+      "circular_share_gain": 0.1,
+      "status": "ILLUSTRATIVE"
+    },
+    "circular_packaging": {
+      "label": "Reusable / bulk packaging",
+      "capex_usd": 4000.0,
+      "fuel_savings_pct": 0.0,
+      "waste_reduction_pct": 0.15,
+      "circular_share_gain": 0.15,
+      "status": "ILLUSTRATIVE"
+    }
+  },
+  "sector_params": {
+    "agro_processing": {
+      "rev_median": 7000,
+      "rev_sigma": 0.55,
+      "material": [
+        0.38,
+        0.52
+      ],
+      "other": [
+        0.1,
+        0.2
+      ],
+      "waste": [
+        2,
+        18
+      ],
+      "gen_fuel": [
+        0.06,
+        0.26
+      ]
+    },
+    "light_manufacturing": {
+      "rev_median": 9000,
+      "rev_sigma": 0.55,
+      "material": [
+        0.4,
+        0.55
+      ],
+      "other": [
+        0.1,
+        0.18
+      ],
+      "waste": [
+        2,
+        24
+      ],
+      "gen_fuel": [
+        0.05,
+        0.2
+      ]
+    },
+    "cold_chain_retail": {
+      "rev_median": 5000,
+      "rev_sigma": 0.5,
+      "material": [
+        0.5,
+        0.62
+      ],
+      "other": [
+        0.08,
+        0.15
+      ],
+      "waste": [
+        2,
+        12
+      ],
+      "gen_fuel": [
+        0.04,
+        0.16
+      ]
+    }
+  },
+  "note": "All SME profiles are synthetic. ILLUSTRATIVE entries must be replaced with cited values."
+}

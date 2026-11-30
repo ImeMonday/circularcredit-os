@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+# raw inputs are not redistributed (check each source's terms)
+data/raw/**
+!data/raw/**/.gitkeep
+*.bak

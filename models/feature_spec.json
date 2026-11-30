@@ -1,0 +1,38 @@
+{
+  "features": [
+    "branches_per_100k",
+    "atms_per_100k",
+    "deposit_accts_per_1000",
+    "loan_accts_per_1000",
+    "mm_accounts_per_1000",
+    "mm_agents_per_100k",
+    "mm_value_pct_gdp",
+    "total_loans_pct_gdp",
+    "total_deposits_pct_gdp",
+    "sme_loans_pct_gdp",
+    "sme_share_of_corp_loan_accts",
+    "gender_ratio_borrowers",
+    "mobile_phone",
+    "internet_use"
+  ],
+  "targets": {
+    "has_account": 80.0,
+    "digital_payment": 60.0,
+    "borrowed_formally": 20.0
+  },
+  "seed": 42,
+  "models": {
+    "has_account": {
+      "classifier": "has_account_laggard_lgbm.joblib",
+      "regressor": "has_account_level_lgbm.joblib"
+    },
+    "digital_payment": {
+      "classifier": "digital_payment_laggard_lgbm.joblib",
+      "regressor": "digital_payment_level_lgbm.joblib"
+    },
+    "borrowed_formally": {
+      "classifier": "borrowed_formally_laggard_lgbm.joblib",
+      "regressor": "borrowed_formally_level_lgbm.joblib"
+    }
+  }
+}

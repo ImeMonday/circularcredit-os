@@ -1,0 +1,139 @@
+{
+  "target": "borrowed_formally",
+  "laggard_threshold_pct": 20.0,
+  "n": 98,
+  "n_laggards": 72,
+  "cv": "5-fold x 5 repeats, out-of-fold",
+  "classification": {
+    "lightgbm": {
+      "roc_auc": 0.8071581196581197,
+      "roc_auc_ci95": [
+        0.6977752196942338,
+        0.8993593146718145
+      ],
+      "pr_auc": 0.912947182303057,
+      "pr_auc_ci95": [
+        0.8402027677311472,
+        0.9635785651906017
+      ],
+      "f1_at_0.5": 0.8741721854304636,
+      "f1_best_threshold_optimistic": 0.8860759493670886,
+      "best_threshold": 0.32,
+      "brier": 0.14701051616854002,
+      "calibration": {
+        "mean_predicted": [
+          0.289,
+          0.707,
+          0.924,
+          0.971,
+          0.993
+        ],
+        "fraction_positive": [
+          0.3,
+          0.737,
+          0.8,
+          0.947,
+          0.9
+        ]
+      },
+      "base_rate": 0.7346938775510204
+    },
+    "logistic_baseline": {
+      "roc_auc": 0.8563034188034188,
+      "roc_auc_ci95": [
+        0.7732033748384023,
+        0.9225824420677361
+      ],
+      "pr_auc": 0.9516392632509177,
+      "pr_auc_ci95": [
+        0.9153046451557904,
+        0.9766559653215935
+      ],
+      "f1_at_0.5": 0.8456375838926175,
+      "f1_best_threshold_optimistic": 0.8711656441717791,
+      "best_threshold": 0.27,
+      "brier": 0.1347061249587009,
+      "calibration": {
+        "mean_predicted": [
+          0.326,
+          0.585,
+          0.817,
+          0.945,
+          0.99
+        ],
+        "fraction_positive": [
+          0.4,
+          0.474,
+          0.8,
+          1.0,
+          1.0
+        ]
+      },
+      "base_rate": 0.7346938775510204
+    }
+  },
+  "regression": {
+    "lightgbm": {
+      "r2": 0.08869406624470522,
+      "r2_ci95": [
+        -0.15660899843365214,
+        0.2602286565300581
+      ],
+      "mae": 7.047262911281782,
+      "rmse": 8.99350049429323,
+      "spearman": 0.38418135653369073
+    },
+    "ridge_baseline": {
+      "r2": 0.10681471666227393,
+      "r2_ci95": [
+        -0.08343145916064981,
+        0.24122317544012978
+      ],
+      "mae": 6.889667278980749,
+      "rmse": 8.90363695149321,
+      "spearman": 0.466741637086652
+    }
+  },
+  "features": [
+    "branches_per_100k",
+    "atms_per_100k",
+    "deposit_accts_per_1000",
+    "loan_accts_per_1000",
+    "mm_accounts_per_1000",
+    "mm_agents_per_100k",
+    "mm_value_pct_gdp",
+    "total_loans_pct_gdp",
+    "total_deposits_pct_gdp",
+    "sme_loans_pct_gdp",
+    "sme_share_of_corp_loan_accts",
+    "gender_ratio_borrowers",
+    "mobile_phone",
+    "internet_use"
+  ],
+  "top_drivers_mean_abs_shap": {
+    "mobile_phone": 0.928,
+    "total_deposits_pct_gdp": 0.8094,
+    "mm_accounts_per_1000": 0.7679,
+    "loan_accts_per_1000": 0.5689,
+    "deposit_accts_per_1000": 0.3747,
+    "total_loans_pct_gdp": 0.3385,
+    "atms_per_100k": 0.3091,
+    "internet_use": 0.2557
+  },
+  "medians_for_missing": {
+    "branches_per_100k": 8.871819786057785,
+    "atms_per_100k": 32.799752911177215,
+    "deposit_accts_per_1000": 1342.9969010147051,
+    "loan_accts_per_1000": 369.6748820115925,
+    "mm_accounts_per_1000": 1300.535589007525,
+    "mm_agents_per_100k": 1216.4219348947381,
+    "mm_value_pct_gdp": 14.61866657055093,
+    "total_loans_pct_gdp": 31.08950395314693,
+    "total_deposits_pct_gdp": 42.22114512838356,
+    "sme_loans_pct_gdp": 5.4901186477202994,
+    "sme_share_of_corp_loan_accts": 74.70942181928739,
+    "gender_ratio_borrowers": 0.7875096038297555,
+    "mobile_phone": 87.0,
+    "internet_use": 75.0
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "n": 1000,
+  "features": [
+    "is_female",
+    "age",
+    "educ",
+    "inc_q",
+    "in_workforce",
+    "urban",
+    "mobile_phone",
+    "internet_use"
+  ],
+  "cv": "5-fold x 10 repeats, out-of-fold",
+  "has_account": {
+    "lightgbm": {
+      "roc_auc": 0.9031498015873016,
+      "roc_auc_ci95": [
+        0.8812529715466483,
+        0.9218086342232013
+      ],
+      "roc_auc_weighted": 0.8821098446781958,
+      "pr_auc": 0.9702266789924978,
+      "pr_auc_ci95": [
+        0.9608425264167891,
+        0.9782869157711377
+      ],
+      "f1_at_0.5": 0.9168734491315137,
+      "f1_best_threshold_optimistic": 0.9205378973105135,
+      "brier": 0.09781228977112971,
+      "calibration": {
+        "mean_predicted": [
+          0.308,
+          0.744,
+          0.908,
+          0.975,
+          0.99
+        ],
+        "fraction_positive": [
+          0.325,
+          0.695,
+          0.92,
+          0.99,
+          0.99
+        ]
+      },
+      "base_rate_unweighted": 0.784
+    },
+    "logistic": {
+      "roc_auc": 0.8831136621315192,
+      "roc_auc_ci95": [
+        0.8579875486597128,
+        0.9053051877924743
+      ],
+      "roc_auc_weighted": 0.862344583596867,
+      "pr_auc": 0.9631960858852835,
+      "pr_auc_ci95": [
+        0.9526016232492505,
+        0.9724474853725872
+      ],
+      "f1_at_0.5": 0.9141104294478528,
+      "f1_best_threshold_optimistic": 0.9156923076923077,
+      "brier": 0.10410345850099204,
+      "calibration": {
+        "mean_predicted": [
+          0.321,
+          0.747,
+          0.903,
+          0.963,
+          0.985
+        ],
+        "fraction_positive": [
+          0.32,
+          0.765,
+          0.875,
+          0.97,
+          0.99
+        ]
+      },
+      "base_rate_unweighted": 0.784
+    },
+    "top_drivers_mean_abs_shap": {
+      "internet_use": 1.0679,
+      "age": 0.676,
+      "urban": 0.3367,
+      "inc_q": 0.3337,
+      "educ": 0.2616,
+      "is_female": 0.2368,
+      "mobile_phone": 0.2006,
+      "in_workforce": 0.1703
+    },
+    "logit_std_coefficients": {
+      "is_female": -0.186,
+      "age": 0.546,
+      "educ": 0.382,
+      "inc_q": 0.396,
+      "in_workforce": 0.409,
+      "urban": 0.351,
+      "mobile_phone": 0.453,
+      "internet_use": 0.995
+    },
+    "gender_gap_pts_female_minus_male": -22.1,
+    "gender_gap_ci95": [
+      -30.6,
+      -13.4
+    ],
+    "residence_gap_pts_rural_minus_urban": -15.9,
+    "residence_gap_ci95": [
+      -24.2,
+      -7.5
+    ]
+  },
+  "digital_payment": {
+    "lightgbm": {
+      "roc_auc": 0.8472646539782538,
+      "roc_auc_ci95": [
+        0.8198825601537936,
+        0.87295215107216
+      ],
+      "roc_auc_weighted": 0.8441173234982053,
+      "pr_auc": 0.9061012766565346,
+      "pr_auc_ci95": [
+        0.8793179598048684,
+        0.9353696943593364
+      ],
+      "f1_at_0.5": 0.863791923340178,
+      "f1_best_threshold_optimistic": 0.8688085676037484,
+      "brier": 0.13762204018786317,
+      "calibration": {
+        "mean_predicted": [
+          0.241,
+          0.579,
+          0.792,
+          0.922,
+          0.958
+        ],
+        "fraction_positive": [
+          0.24,
+          0.59,
+          0.78,
+          0.925,
+          0.955
+        ]
+      },
+      "base_rate_unweighted": 0.698
+    },
+    "logistic": {
+      "roc_auc": 0.846296893679197,
+      "roc_auc_ci95": [
+        0.8204088643642949,
+        0.87126956067577
+      ],
+      "roc_auc_weighted": 0.8317629747536772,
+      "pr_auc": 0.9215661969666994,
+      "pr_auc_ci95": [
+        0.9024773258401263,
+        0.9396530568794599
+      ],
+      "f1_at_0.5": 0.8637288135593221,
+      "f1_best_threshold_optimistic": 0.8661005878510777,
+      "brier": 0.1411833102376699,
+      "calibration": {
+        "mean_predicted": [
+          0.244,
+          0.592,
+          0.79,
+          0.914,
+          0.951
+        ],
+        "fraction_positive": [
+          0.255,
+          0.565,
+          0.8,
+          0.9,
+          0.97
+        ]
+      },
+      "base_rate_unweighted": 0.698
+    },
+    "top_drivers_mean_abs_shap": {
+      "internet_use": 0.9455,
+      "age": 0.3996,
+      "inc_q": 0.3715,
+      "in_workforce": 0.2587,
+      "mobile_phone": 0.2017,
+      "is_female": 0.1177,
+      "educ": 0.1143,
+      "urban": 0.0526
+    },
+    "logit_std_coefficients": {
+      "is_female": -0.078,
+      "age": 0.273,
+      "educ": 0.222,
+      "inc_q": 0.4,
+      "in_workforce": 0.455,
+      "urban": 0.068,
+      "mobile_phone": 0.459,
+      "internet_use": 0.918
+    },
+    "gender_gap_pts_female_minus_male": -17.2,
+    "gender_gap_ci95": [
+      -25.7,
+      -8.1
+    ],
+    "residence_gap_pts_rural_minus_urban": -8.6,
+    "residence_gap_ci95": [
+      -17.1,
+      -0.2
+    ]
+  },
+  "unbanked_n": 216
+}
