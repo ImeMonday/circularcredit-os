@@ -7,6 +7,8 @@
 | **Competition** | 10Alytics Global Hackathon 2026 |
 | **Track** | Finance (UN SDG 12: Responsible Consumption and Production) |
 | **Team** | PrimeQuest: Imeobong Monday, Josephine, Nsikakabasi |
+| **Live demo** | https://circularcredit-os.streamlit.app/ |
+| **Repository** | https://github.com/ImeMonday/circularcredit-os |
 | **Submission deadline** | 30 November 2026, 10:59 PM GMT |
 
 ---
